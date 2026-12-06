@@ -1,0 +1,47 @@
+{
+  "id": "git-intro",
+  "title": {
+    "en": "Git Fundamentals",
+    "ne": "Git का आधारभूत कुरा"
+  },
+  "summary": {
+    "en": "Learn repositories, commits and basic version control.",
+    "ne": "Repository, commit र version control का आधारभूत कुरा सिक्नुहोस्।"
+  },
+  "sections": [
+    {
+      "heading": {
+        "en": "What is Git?",
+        "ne": "Git भनेको के हो?"
+      },
+      "body": {
+        "en": "Git is a version-control system. It records changes to project files so developers can review history and collaborate. Git is different from GitHub, which is a hosting and collaboration service.",
+        "ne": "Git एउटा version-control system हो। यसले project का file मा भएका परिवर्तनको इतिहास राख्छ र developer लाई सहकार्य गर्न मद्दत गर्छ। Git र GitHub फरक हुन्। Git tool हो भने GitHub hosting र collaboration service हो।"
+      }
+    },
+    {
+      "heading": {
+        "en": "Create a repository",
+        "ne": "Repository बनाउने"
+      },
+      "body": {
+        "en": "Open your project directory and run git init. This creates a local Git repository. Use git status to inspect the current state.",
+        "ne": "आफ्नो project directory खोलेर git init चलाउनुहोस्। यसले local Git repository बनाउँछ। हालको अवस्था हेर्न git status चलाउनुहोस्।"
+      }
+    },
+    {
+      "heading": {
+        "en": "Create a commit",
+        "ne": "Commit बनाउने"
+      },
+      "body": {
+        "en": "Use git add README.md to stage a file, then git commit -m \"docs: update README\" to record the staged change. Review staged files before committing and never commit passwords or API keys.",
+        "ne": "File stage गर्न git add README.md चलाउनुहोस्। त्यसपछि git commit -m \"docs: update README\" प्रयोग गरेर परिवर्तन अभिलेख गर्नुहोस्। Commit गर्नुअघि staged file जाँच्नुहोस् र password वा API key कहिल्यै commit नगर्नुहोस्।"
+      }
+    }
+  ],
+  "schema_version": "1.0",
+  "level": "beginner",
+  "estimated_minutes": 20,
+  "prerequisites": []
+}

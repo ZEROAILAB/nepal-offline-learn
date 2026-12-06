@@ -1,0 +1,2 @@
+[console_scripts]
+nol = nepal_offline_learn.cli:main

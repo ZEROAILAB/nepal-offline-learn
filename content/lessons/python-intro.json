@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "python-intro",
+  "title": {
+    "en": "Introduction to Python",
+    "ne": "Python को परिचय"
+  },
+  "summary": {
+    "en": "Understand Python and run your first small program.",
+    "ne": "Python बुझ्नुहोस् र आफ्नो पहिलो सानो program चलाउनुहोस्।"
+  },
+  "level": "beginner",
+  "estimated_minutes": 20,
+  "prerequisites": [],
+  "sections": [
+    {
+      "heading": {
+        "en": "What is Python?",
+        "ne": "Python भनेको के हो?"
+      },
+      "body": {
+        "en": "Python is a general-purpose programming language used in web development, automation, data analysis and artificial intelligence.",
+        "ne": "Python एउटा general-purpose programming language हो। यो web development, automation, data analysis र artificial intelligence मा प्रयोग हुन्छ।"
+      }
+    },
+    {
+      "heading": {
+        "en": "Your first program",
+        "ne": "तपाईंको पहिलो program"
+      },
+      "body": {
+        "en": "Create a file named hello.py and write: print(\"Namaste Nepal\"). Run it with python hello.py.",
+        "ne": "hello.py नामको file बनाएर print(\"Namaste Nepal\") लेख्नुहोस्। त्यसपछि python hello.py चलाउनुहोस्।"
+      }
+    }
+  ]
+}

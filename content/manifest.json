@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "library_id": "zero-nepal-offline-learn",
+  "lessons": [
+    {
+      "id": "git-intro",
+      "path": "lessons/git-intro.json",
+      "sha256": "c6e4ae09ec5c266fab199e51e8e3848e22fbef0a2a27c840bfd219d46cac9008"
+    },
+    {
+      "id": "nepali-unicode",
+      "path": "lessons/nepali-unicode.json",
+      "sha256": "c9ea579e6406494611b0234f0a3c025b17ee581e05e9277e581eeae2cc33126a"
+    },
+    {
+      "id": "python-intro",
+      "path": "lessons/python-intro.json",
+      "sha256": "58b9672f9ad55794cf45f3ec7a739a656f26dce4b1052d0f839045d024eb9612"
+    }
+  ]
+}

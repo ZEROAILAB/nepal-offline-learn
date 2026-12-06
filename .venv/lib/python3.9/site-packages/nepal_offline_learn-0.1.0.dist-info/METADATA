@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: nepal-offline-learn
+Version: 0.1.0
+Summary: Bilingual offline learning tools for Nepal
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+
+# nepal-offline-learn
+Offline-first open educational tools for underserved communities

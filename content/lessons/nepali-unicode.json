@@ -1,0 +1,47 @@
+{
+  "id": "nepali-unicode",
+  "title": {
+    "en": "Nepali Unicode Basics",
+    "ne": "नेपाली Unicode का आधारभूत कुरा"
+  },
+  "summary": {
+    "en": "Understand Unicode, UTF-8 and safe handling of Nepali text.",
+    "ne": "Unicode, UTF-8 र नेपाली text सुरक्षित रूपमा प्रयोग गर्ने तरिका बुझ्नुहोस्।"
+  },
+  "sections": [
+    {
+      "heading": {
+        "en": "Unicode and UTF-8",
+        "ne": "Unicode र UTF-8"
+      },
+      "body": {
+        "en": "Unicode assigns code points to characters across writing systems. UTF-8 is an encoding that represents Unicode code points as bytes. They are related but are not the same thing.",
+        "ne": "Unicode ले विभिन्न लिपिका character लाई code point प्रदान गर्छ। UTF-8 भने Unicode code point लाई byte मा प्रतिनिधित्व गर्ने encoding हो। यी सम्बन्धित छन्, तर एउटै कुरा होइनन्।"
+      }
+    },
+    {
+      "heading": {
+        "en": "Nepali text in Python",
+        "ne": "Python मा नेपाली text"
+      },
+      "body": {
+        "en": "Python strings can contain Nepali text directly. Example: text = \"नमस्ते नेपाल\". Use text.encode(\"utf-8\") to encode it and decode(\"utf-8\") to convert the bytes back into text.",
+        "ne": "Python string मा नेपाली text सिधै राख्न सकिन्छ। उदाहरण: text = \"नमस्ते नेपाल\"। text.encode(\"utf-8\") ले text लाई byte मा बदल्छ र decode(\"utf-8\") ले byte लाई फेरि text मा बदल्छ।"
+      }
+    },
+    {
+      "heading": {
+        "en": "Unicode normalization",
+        "ne": "Unicode normalization"
+      },
+      "body": {
+        "en": "Visually similar text can sometimes use different code-point sequences. Python's unicodedata module supports NFC, NFD, NFKC and NFKD. Choose a form based on the task and preserve original text when exact representation matters.",
+        "ne": "हेर्दा उस्तै देखिने text मा फरक code-point sequence हुन सक्छ। Python को unicodedata module ले NFC, NFD, NFKC र NFKD उपलब्ध गराउँछ। कामअनुसार normalization form छान्नुहोस् र मूल text आवश्यक हुँदा जस्ताको तस्तै सुरक्षित राख्नुहोस्।"
+      }
+    }
+  ],
+  "schema_version": "1.0",
+  "level": "beginner",
+  "estimated_minutes": 20,
+  "prerequisites": []
+}

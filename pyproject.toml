@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nepal-offline-learn"
+version = "0.1.0"
+description = "Bilingual offline learning tools for Nepal"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+nol = "nepal_offline_learn.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
