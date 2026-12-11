@@ -3,6 +3,23 @@
   <img src="https://raw.githubusercontent.com/ZEROAILAB/ZEROAILAB/main/zero-ai-lab.svg" alt="ZERO AI Lab" width="320"/>
 
   <h1>Nepal Offline Learn</h1>
+  <p><strong>Bilingual, offline-first learning tools maintained by ZERO AI Lab</strong></p>
+  <p>
+    <a href="https://github.com/ZEROAILAB"><img src="https://img.shields.io/badge/ZERO%20AI%20LAB-RESEARCH-0E7490?style=for-the-badge" alt="ZERO AI Lab"/></a>
+    <img src="https://img.shields.io/badge/category-Offline%20Learning-334155?style=for-the-badge" alt="Offline Learning"/>
+    <img src="https://img.shields.io/badge/status-early%20development-64748B?style=for-the-badge" alt="early development"/>
+  </p>
+  <p><a href="https://github.com/ZEROAILAB">Organization</a> · <a href="https://github.com/ZEROAILAB/nepal-offline-learn">Repository</a></p>
+
+</div>
+
+---
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ZEROAILAB/ZEROAILAB/main/zero-ai-lab.svg" alt="ZERO AI Lab" width="320"/>
+
+  <h1>Nepal Offline Learn</h1>
   <p><strong>Bilingual, offline-first learning tools maintained by ZERO AI Lab.</strong></p>
   <p>
     <a href="https://github.com/ZEROAILAB"><img src="https://img.shields.io/badge/ZERO%20AI%20LAB-RESEARCH-0E7490?style=for-the-badge" alt="ZERO AI Lab"/></a>
