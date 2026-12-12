@@ -79,6 +79,8 @@ SHA-256 detects changes against the manifest. It does not authenticate the publi
 
 ## Limitations
 
+See [content and progress model](docs/content-and-progress-model.md) for lesson validation, search behavior, hashing, and local-storage boundaries.
+
 This release is a Python command-line library, not a mobile or web application. Search uses text matching, not semantic search. The included lessons are introductory.
 
 ## Contributing
